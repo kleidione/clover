@@ -1,0 +1,11 @@
+Highlights & Device Specific Changes:
+Build type: Stable
+Device: REDMI Note 15 5G / POCO M8 5G
+Device maintainer: Kleidione
+
+===== 06 December 2026 =====
+
+* Add various Lottie illustrations
+* Add pocket mode
+* Add TrickStore and PlayIntegrity
+* Complete Brazilian Portuguese translation
