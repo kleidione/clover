@@ -3,9 +3,9 @@ Build type: Stable
 Device: REDMI Note 15 5G / POCO M8 5G
 Device maintainer: Kleidione
 
-===== 06 December 2026 =====
+===== 11 December 2026 =====
 
-* Add various Lottie illustrations
-* Add pocket mode
-* Add TrickStore and PlayIntegrity
-* Complete Brazilian Portuguese translation
+* Updated blobs to OS4.0.9.0.XPQMIXM
+* UI improvements for TrickyStore and PlayIntegrity
+* Added option to hide apps from the Play Store
+* 3-button navigation option frozen until fixed in source
