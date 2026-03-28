@@ -3,13 +3,10 @@ Build type: Stable
 Device: REDMI Note 15 5G / POCO M8 5G
 Device maintainer: Kleidione
 
-===== 27 December 2026 =====
+===== 28 December 2026 =====
 
-- Updated to version 4.3
-- Added Launcher3 as the default launcher
-- Added new Dolby app
-- Added Dynamic Island
-- Added proper DT2W implementation
-- Fixed 3-button navigation
-- Fixed Play Integrity (now properly fetches PIF)
+- Fixed overlay conflict in blur level
+- Fixed status bar alignment with the dynamic island
+- Added elastic pulse effect to dynamic island actions
+- Added weather alerts to the dynamic island
 - Other system stability improvements
