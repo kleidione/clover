@@ -3,10 +3,9 @@ Build type: Stable
 Device: REDMI Note 15 5G / POCO M8 5G
 Device maintainer: Kleidione
 
-===== 28 December 2026 =====
+===== 29 December 2026 =====
 
-- Fixed overlay conflict in blur level
-- Fixed status bar alignment with the dynamic island
-- Added elastic pulse effect to dynamic island actions
-- Added weather alerts to the dynamic island
+- TrickyStore improvements
+- Dynamic Island improvements
+- Added option to hide apps from other apps
 - Other system stability improvements
